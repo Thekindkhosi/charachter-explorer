@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand Colors */
+  --color-primary: #b5e853;
+  --color-primary-hover: #a3d641;
+  --color-primary-foreground: #10140a;
+
+  --color-secondary: #243126;
+  --color-secondary-hover: #304035;
+
+  --color-accent: #64d8cb;
+
+  /* Surface Colors */
+  --color-background: #0f172a;
+  --color-surface: #1e293b;
+  --color-surface-hover: #293548;
+  --color-elevated: #334155;
+
+  /* Text Colors */
+  --color-foreground: #f1f5f0;
+  --color-text-secondary: #a5b2a8;
+  --color-text-muted: #849188;
+
+  /* Border Colors */
+  --color-border: #2b3730;
+  --color-border-hover: #46594d;
+
+  /* Feedback Colors */
+  --color-success: #4ade80;
+  --color-warning: #fbbf24;
+  --color-danger: #f87171;
+  --color-info: #60a5fa;
+
+  /* Character Status */
+  --color-alive: #4ade80;
+  --color-dead: #f87171;
+  --color-unknown: #9ca3af;
+
+  /* Font Families */
+  --font-sans: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Typography Scale */
+  --text-display: 3rem;
+  --text-h1: 2.25rem;
+  --text-h2: 1.75rem;
+  --text-h3: 1.5rem;
+  --text-h4: 1.25rem;
+
+  --text-body: 1rem;
+  --text-body-small: 0.875rem;
+  --text-caption: 0.75rem;
+  --text-button: 0.875rem;
+
+  /* Border Radius */
+  --radius-button: 0.5rem;
+  --radius-input: 0.5rem;
+  --radius-card: 0.75rem;
+
+  /* Layout */
+  --spacing-sidebar: 16rem;
+  --spacing-header: 4rem;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+
+  button {
+    @apply cursor-pointer;
+  }
+
+  * {
+    @apply border-border;
+  }
+}
